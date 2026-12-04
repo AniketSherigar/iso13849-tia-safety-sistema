@@ -122,5 +122,5 @@ Evaluated four industrial safety circuits by deriving **Required Performance Lev
 * **Functional Safety Evaluation:** IFA SISTEMA, EN ISO 13849-1 / 13849-2, EN 574 (Two-Hand Control), IEC 61800-5-2 (STO / SLS), IEC 60947-4-1 / 60947-5-1 (Direct Opening & Mirror Contacts).
 
 ```bash
-git clone [https://github.com/](https://github.com/)Anniii001/iso13849-tia-safety-sistema.git
+git clone [https://github.com/](https://github.com/)AniketSherigar/iso13849-tia-safety-sistema.git
 ```
